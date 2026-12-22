@@ -14,6 +14,20 @@
 
 The browser dashboard has four views: [Overview](dashboards/screenshots/web/overview.png), [Line performance](dashboards/screenshots/web/line-performance.png), [Diagnostics](dashboards/screenshots/web/diagnostics.png), and [Priorities](dashboards/screenshots/web/priorities.png). [Light](dashboards/screenshots/web/overview-mobile.png) and [dark](dashboards/screenshots/web/overview-mobile-dark.png) mobile captures show the responsive opening view. The [dark-theme Overview](dashboards/screenshots/web/overview-dark.png), [Line performance](dashboards/screenshots/web/line-performance-dark.png), [Diagnostics](dashboards/screenshots/web/diagnostics-dark.png), and [Priorities](dashboards/screenshots/web/priorities-dark.png) captures document the alternate theme.
 
+## NYC mobility analytics: three views of one system
+
+This repository is the hub for the NYC mobility projects. TransitPulse (this page) is the core analysis. The other two views build on it.
+
+| View | Question | Status | Where |
+|---|---|---|---|
+| **TransitPulse** (core) | How reliable is the subway, and where should investigation start? | Complete, live dashboard | This page |
+| **Holiday Demand** (forecasting) | How accurately can public data forecast holiday taxi and subway demand? | Complete, separate repository with its own daily forecast pipeline | [NYC Holiday Demand](https://github.com/DhruvShah-Dev/nyc-holiday-demand) |
+| **AssetPulse** (maintenance) | Which cars and fleet classes drive repeat maintenance work? | Planning only | [lenses/asset-maintenance](lenses/asset-maintenance/README.md) |
+
+**Cross-view finding.** Weekday ridership falls about 12% inside holiday windows, but month-level subway reliability shows no detectable holiday effect (the confidence intervals straddle zero). See [Do holidays move subway reliability?](docs/HOLIDAY_LINK.md).
+
+![Holiday-window weekdays versus subway reliability, 48 months](dashboards/screenshots/holiday_link.png)
+
 ## The decision in three findings
 
 | Finding | Evidence | Implication |
